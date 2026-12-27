@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" width="860" height="290" role="img" aria-labelledby="t d">
+<title id="t">1 billion numbers, one processor core</title><desc id="d">Bar chart. ThunderSort 6.93 seconds, Google vqsort 9.85 seconds, Intel x86-simd-sort 11.29 seconds.</desc>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}@keyframes run{from{transform:translateX(var(--from))}to{transform:none}}@keyframes show{from{opacity:0}to{opacity:1}}.b0{animation:run 6.93s linear both}.v0{animation:show .25s linear 6.93s both}.b1{animation:run 9.85s linear both}.v1{animation:show .25s linear 9.85s both}.b2{animation:run 11.29s linear both}.v2{animation:show .25s linear 11.29s both}@media (prefers-reduced-motion:reduce){.b0,.b1,.b2,.v0,.v1,.v2{animation:none}}</style>
+<rect x="0.5" y="0.5" width="859" height="289" rx="12" fill="#0d1117" stroke="#3d444d"/>
+<text x="32.0" y="44.0" font-size="21" font-weight="650" text-anchor="start" fill="#f0f6fc">1 billion numbers, one processor core</text>
+<text x="32.0" y="68.0" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">Seconds to sort 1,000,000,000 random integers, average of 10 runs. The bars run in real time.</text>
+<text x="32.0" y="176.0" font-size="68" font-weight="700" text-anchor="start" fill="#f0f6fc" letter-spacing="-2">1.4×</text>
+<text x="34.0" y="204.0" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">as fast as the better one</text>
+<text x="34.0" y="223.0" font-size="14" font-weight="400" text-anchor="start" fill="#9198a1">of Google and Intel</text>
+<clipPath id="lane"><rect x="430" y="90" width="398" height="180"/></clipPath>
+<text x="416.0" y="129.0" font-size="15" font-weight="650" text-anchor="end" fill="#f0f6fc">ThunderSort</text>
+<g clip-path="url(#lane)">
+<path d="M430.0 112.0h196.1a4.0 4.0 0 0 1 4.0 4.0v16.0a4.0 4.0 0 0 1 -4.0 4.0h-196.1z" fill="#338ced" class="b0" style="--from:-200px"/>
+</g>
+<text x="640.1" y="129.0" font-size="15" font-weight="650" text-anchor="start" fill="#f0f6fc" class="v0">6.93 s</text>
+<text x="416.0" y="179.0" font-size="15" font-weight="400" text-anchor="end" fill="#9198a1">Google vqsort</text>
+<g clip-path="url(#lane)">
+<path d="M430.0 162.0h280.5a4.0 4.0 0 0 1 4.0 4.0v16.0a4.0 4.0 0 0 1 -4.0 4.0h-280.5z" fill="#e76624" class="b1" style="--from:-285px"/>
+</g>
+<text x="724.5" y="179.0" font-size="15" font-weight="400" text-anchor="start" fill="#f0f6fc" class="v1">9.85 s</text>
+<text x="416.0" y="229.0" font-size="15" font-weight="400" text-anchor="end" fill="#9198a1">Intel x86-simd-sort</text>
+<g clip-path="url(#lane)">
+<path d="M430.0 212.0h322.0a4.0 4.0 0 0 1 4.0 4.0v16.0a4.0 4.0 0 0 1 -4.0 4.0h-322.0z" fill="#00a888" class="b2" style="--from:-326px"/>
+</g>
+<text x="766.0" y="229.0" font-size="15" font-weight="400" text-anchor="start" fill="#f0f6fc" class="v2">11.29 s</text>
+<line x1="430.0" y1="98.0" x2="430.0" y2="250.0" stroke="#4b535d" stroke-width="1.0"/>
+</svg>

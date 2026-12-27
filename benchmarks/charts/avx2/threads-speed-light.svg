@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 368" width="860" height="368" role="img" aria-labelledby="t d">
+<title id="t">More values</title><desc id="d">Line charts. 1 million to 1 billion values with 8 threads: ThunderSort 452.8 847.4 929.6 824.5, Intel x86-simd-sort 369.8 557.3 495.8 439.6 million per second for 1M 10M 100M 1B.</desc>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<rect x="0.5" y="0.5" width="859" height="367" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="32.0" y="44.0" font-size="21" font-weight="650" text-anchor="start" fill="#191919">More values</text>
+<text x="32.0" y="68.0" font-size="14" font-weight="400" text-anchor="start" fill="#59636e">Million random int values sorted in each second, higher is better</text>
+<rect x="32.0" y="90" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="51.0" y="100.0" font-size="14" font-weight="600" text-anchor="start" fill="#191919">ThunderSort</text>
+<rect x="159.7" y="90" width="12" height="12" rx="3" fill="#00b894"/>
+<text x="178.7" y="100.0" font-size="14" font-weight="400" text-anchor="start" fill="#191919">Intel x86-simd-sort</text>
+<text x="32.0" y="136.0" font-size="15" font-weight="600" text-anchor="start" fill="#191919">1 million to 1 billion values with 8 threads</text>
+<line x1="62.0" y1="324.0" x2="820.0" y2="324.0" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="54.0" y="328.0" font-size="11" font-weight="400" text-anchor="end" fill="#59636e">0</text>
+<line x1="62.0" y1="282.0" x2="820.0" y2="282.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="54.0" y="286.0" font-size="11" font-weight="400" text-anchor="end" fill="#59636e">250</text>
+<line x1="62.0" y1="240.0" x2="820.0" y2="240.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="54.0" y="244.0" font-size="11" font-weight="400" text-anchor="end" fill="#59636e">500</text>
+<line x1="62.0" y1="198.0" x2="820.0" y2="198.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="54.0" y="202.0" font-size="11" font-weight="400" text-anchor="end" fill="#59636e">750</text>
+<line x1="62.0" y1="156.0" x2="820.0" y2="156.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="54.0" y="160.0" font-size="11" font-weight="400" text-anchor="end" fill="#59636e">1000</text>
+<text x="72.0" y="342.0" font-size="11" font-weight="400" text-anchor="middle" fill="#59636e">1M</text>
+<text x="318.0" y="342.0" font-size="11" font-weight="400" text-anchor="middle" fill="#59636e">10M</text>
+<text x="564.0" y="342.0" font-size="11" font-weight="400" text-anchor="middle" fill="#59636e">100M</text>
+<text x="810.0" y="342.0" font-size="11" font-weight="400" text-anchor="middle" fill="#59636e">1B</text>
+<polyline points="72.0,261.9 318.0,230.4 564.0,240.7 810.0,250.1" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.0" cy="261.9" r="4.0" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="318.0" cy="230.4" r="4.0" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="564.0" cy="240.7" r="4.0" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="810.0" cy="250.1" r="4.0" fill="#00b894" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="72.0,247.9 318.0,181.6 564.0,167.8 810.0,185.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.0" cy="247.9" r="4.0" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="318.0" cy="181.6" r="4.0" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="564.0" cy="167.8" r="4.0" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="810.0" cy="185.5" r="4.0" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+</svg>

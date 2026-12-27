@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" width="860" height="290" role="img" aria-labelledby="t d">
+<title id="t">1 billion numbers, 8 processor cores</title><desc id="d">Bar chart. ThunderSort, 8 threads 0.78 seconds, Intel x86-simd-sort, 8 threads 1.41 seconds.</desc>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}@keyframes run{from{transform:translateX(var(--from))}to{transform:none}}@keyframes show{from{opacity:0}to{opacity:1}}.b0{animation:run 0.78s linear both}.v0{animation:show .25s linear 0.78s both}.b1{animation:run 1.41s linear both}.v1{animation:show .25s linear 1.41s both}@media (prefers-reduced-motion:reduce){.b0,.b1,.v0,.v1{animation:none}}</style>
+<rect x="0.5" y="0.5" width="859" height="289" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="32.0" y="44.0" font-size="21" font-weight="650" text-anchor="start" fill="#191919">1 billion numbers, 8 processor cores</text>
+<text x="32.0" y="68.0" font-size="14" font-weight="400" text-anchor="start" fill="#59636e">Seconds to sort 1,000,000,000 random integers, average of 10 runs. The bars run in real time.</text>
+<text x="32.0" y="176.0" font-size="68" font-weight="700" text-anchor="start" fill="#191919" letter-spacing="-2">1.8×</text>
+<text x="34.0" y="204.0" font-size="14" font-weight="400" text-anchor="start" fill="#59636e">as fast as Intel</text>
+<text x="34.0" y="223.0" font-size="14" font-weight="400" text-anchor="start" fill="#59636e">with the same threads</text>
+<clipPath id="lane"><rect x="430" y="90" width="398" height="180"/></clipPath>
+<text x="416.0" y="129.0" font-size="15" font-weight="650" text-anchor="end" fill="#191919">ThunderSort, 8 threads</text>
+<g clip-path="url(#lane)">
+<path d="M430.0 112.0h175.1a4.0 4.0 0 0 1 4.0 4.0v16.0a4.0 4.0 0 0 1 -4.0 4.0h-175.1z" fill="#257de0" class="b0" style="--from:-179px"/>
+</g>
+<text x="619.1" y="129.0" font-size="15" font-weight="650" text-anchor="start" fill="#191919" class="v0">0.78 s</text>
+<text x="416.0" y="179.0" font-size="15" font-weight="400" text-anchor="end" fill="#59636e">Intel x86-simd-sort, 8 threads</text>
+<g clip-path="url(#lane)">
+<path d="M430.0 162.0h322.0a4.0 4.0 0 0 1 4.0 4.0v16.0a4.0 4.0 0 0 1 -4.0 4.0h-322.0z" fill="#00b894" class="b1" style="--from:-326px"/>
+</g>
+<text x="766.0" y="179.0" font-size="15" font-weight="400" text-anchor="start" fill="#191919" class="v1">1.41 s</text>
+<line x1="430.0" y1="98.0" x2="430.0" y2="250.0" stroke="#c2c2c2" stroke-width="1.0"/>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 540" width="860" height="540" role="img" aria-labelledby="t d">
+<title id="t">Numbers, and keys with row numbers</title><desc id="d">Bar chart. int: ThunderSort, 8 threads 1.21, Intel x86-simd-sort, 8 threads 2.27, ThunderSort, 1 thread 6.92. int64_t: ThunderSort, 8 threads 2.46, Intel x86-simd-sort, 8 threads 4.84, ThunderSort, 1 thread 11.92. double: ThunderSort, 8 threads 2.56, Intel x86-simd-sort, 8 threads 4.25, ThunderSort, 1 thread 14.63. 32-bit keys + rows: ThunderSort, 8 threads 2.33, Intel x86-simd-sort, 8 threads 4.80, ThunderSort, 1 thread 10.71. 64-bit keys + rows: ThunderSort, 8 threads 5.83, Intel x86-simd-sort, 8 threads 8.89, ThunderSort, 1 thread 17.27.</desc>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<rect x="0.5" y="0.5" width="859" height="539" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="32.0" y="44.0" font-size="21" font-weight="650" text-anchor="start" fill="#191919">Numbers, and keys with row numbers</text>
+<text x="32.0" y="68.0" font-size="14" font-weight="400" text-anchor="start" fill="#59636e">Average seconds to sort 1 billion random values, shorter is better</text>
+<rect x="32.0" y="90" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="51.0" y="100.0" font-size="14" font-weight="600" text-anchor="start" fill="#191919">ThunderSort, 8 threads</text>
+<rect x="244.4" y="90" width="12" height="12" rx="3" fill="#00b894"/>
+<text x="263.4" y="100.0" font-size="14" font-weight="400" text-anchor="start" fill="#191919">Intel x86-simd-sort, 8 threads</text>
+<rect x="497.4" y="90" width="12" height="12" rx="3" fill="#eda100"/>
+<text x="516.4" y="100.0" font-size="14" font-weight="400" text-anchor="start" fill="#191919">ThunderSort, 1 thread</text>
+<line x1="210.0" y1="118.0" x2="210.0" y2="494.0" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="210.0" y="514.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">0</text>
+<line x1="350.5" y1="118.0" x2="350.5" y2="494.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="350.5" y="514.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">5 s</text>
+<line x1="491.0" y1="118.0" x2="491.0" y2="494.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="491.0" y="514.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">10 s</text>
+<line x1="631.5" y1="118.0" x2="631.5" y2="494.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="631.5" y="514.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">15 s</text>
+<line x1="772.0" y1="118.0" x2="772.0" y2="494.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="772.0" y="514.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">20 s</text>
+<text x="194.0" y="159.0" font-size="15" font-weight="600" text-anchor="end" fill="#191919">int</text>
+<path d="M210.0 128.0h30.1a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-30.1z" fill="#257de0"/>
+<text x="252.1" y="140.5" font-size="13" font-weight="650" text-anchor="start" fill="#191919">1.21</text>
+<path d="M210.0 146.0h59.9a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-59.9z" fill="#00b894"/>
+<text x="281.9" y="158.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">2.27</text>
+<path d="M210.0 164.0h190.4a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-190.4z" fill="#eda100"/>
+<text x="412.4" y="176.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">6.92</text>
+<text x="194.0" y="235.0" font-size="15" font-weight="600" text-anchor="end" fill="#191919">int64_t</text>
+<path d="M210.0 204.0h65.1a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-65.1z" fill="#257de0"/>
+<text x="287.1" y="216.5" font-size="13" font-weight="650" text-anchor="start" fill="#191919">2.46</text>
+<path d="M210.0 222.0h132.1a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-132.1z" fill="#00b894"/>
+<text x="354.1" y="234.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">4.84</text>
+<path d="M210.0 240.0h331.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-331.0z" fill="#eda100"/>
+<text x="553.0" y="252.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">11.92</text>
+<text x="194.0" y="311.0" font-size="15" font-weight="600" text-anchor="end" fill="#191919">double</text>
+<path d="M210.0 280.0h67.9a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-67.9z" fill="#257de0"/>
+<text x="289.9" y="292.5" font-size="13" font-weight="650" text-anchor="start" fill="#191919">2.56</text>
+<path d="M210.0 298.0h115.4a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-115.4z" fill="#00b894"/>
+<text x="337.4" y="310.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">4.25</text>
+<path d="M210.0 316.0h407.2a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-407.2z" fill="#eda100"/>
+<text x="629.2" y="328.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">14.63</text>
+<text x="194.0" y="387.0" font-size="15" font-weight="600" text-anchor="end" fill="#191919">32-bit keys + rows</text>
+<path d="M210.0 356.0h61.6a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-61.6z" fill="#257de0"/>
+<text x="283.6" y="368.5" font-size="13" font-weight="650" text-anchor="start" fill="#191919">2.33</text>
+<path d="M210.0 374.0h131.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-131.0z" fill="#00b894"/>
+<text x="353.0" y="386.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">4.80</text>
+<path d="M210.0 392.0h297.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-297.0z" fill="#eda100"/>
+<text x="519.0" y="404.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">10.71</text>
+<text x="194.0" y="463.0" font-size="15" font-weight="600" text-anchor="end" fill="#191919">64-bit keys + rows</text>
+<path d="M210.0 432.0h159.9a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-159.9z" fill="#257de0"/>
+<text x="381.9" y="444.5" font-size="13" font-weight="650" text-anchor="start" fill="#191919">5.83</text>
+<path d="M210.0 450.0h245.8a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-245.8z" fill="#00b894"/>
+<text x="467.8" y="462.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">8.89</text>
+<path d="M210.0 468.0h481.3a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-481.3z" fill="#eda100"/>
+<text x="703.3" y="480.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">17.27</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 450" width="860" height="450" role="img" aria-labelledby="t d">
+<title id="t">Slightly unsorted data</title><desc id="d">Bar chart. Swapped neighbours: ThunderSort, 8 threads 0.0109, Intel x86-simd-sort, 8 threads 0.138. Swapped neighbours: ThunderSort, 8 threads 0.0158, Intel x86-simd-sort, 8 threads 0.284. Swapped neighbours: ThunderSort, 8 threads 0.0246, Intel x86-simd-sort, 8 threads 0.266. Late values: ThunderSort, 8 threads 0.0214, Intel x86-simd-sort, 8 threads 0.139. Late values: ThunderSort, 8 threads 0.0238, Intel x86-simd-sort, 8 threads 0.283.</desc>
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<rect x="0.5" y="0.5" width="859" height="449" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="32.0" y="44.0" font-size="21" font-weight="650" text-anchor="start" fill="#191919">Slightly unsorted data</text>
+<text x="32.0" y="68.0" font-size="14" font-weight="400" text-anchor="start" fill="#59636e">Average seconds to sort 100 million values, shorter is better</text>
+<rect x="32.0" y="90" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="51.0" y="100.0" font-size="14" font-weight="600" text-anchor="start" fill="#191919">ThunderSort, 8 threads</text>
+<rect x="244.4" y="90" width="12" height="12" rx="3" fill="#00b894"/>
+<text x="263.4" y="100.0" font-size="14" font-weight="400" text-anchor="start" fill="#191919">Intel x86-simd-sort, 8 threads</text>
+<line x1="210.0" y1="118.0" x2="210.0" y2="404.0" stroke="#c2c2c2" stroke-width="1.0"/>
+<text x="210.0" y="424.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">0</text>
+<line x1="397.3" y1="118.0" x2="397.3" y2="404.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="397.3" y="424.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">0.1 s</text>
+<line x1="584.7" y1="118.0" x2="584.7" y2="404.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="584.7" y="424.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">0.2 s</text>
+<line x1="772.0" y1="118.0" x2="772.0" y2="404.0" stroke="#e7e7e7" stroke-width="1.0"/>
+<text x="772.0" y="424.0" font-size="12" font-weight="400" text-anchor="middle" fill="#59636e">0.3 s</text>
+<text x="194.0" y="142.0" font-size="15" font-weight="600" text-anchor="end" fill="#191919">Swapped neighbours</text>
+<text x="194.0" y="161.0" font-size="12" font-weight="400" text-anchor="end" fill="#59636e">int</text>
+<path d="M210.0 128.0h16.5a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-16.5z" fill="#257de0"/>
+<text x="238.5" y="140.5" font-size="13" font-weight="650" text-anchor="start" fill="#191919">0.0109</text>
+<path d="M210.0 146.0h255.2a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-255.2z" fill="#00b894"/>
+<text x="477.2" y="158.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">0.138</text>
+<text x="194.0" y="200.0" font-size="15" font-weight="600" text-anchor="end" fill="#191919">Swapped neighbours</text>
+<text x="194.0" y="219.0" font-size="12" font-weight="400" text-anchor="end" fill="#59636e">int64_t</text>
+<path d="M210.0 186.0h25.5a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-25.5z" fill="#257de0"/>
+<text x="247.5" y="198.5" font-size="13" font-weight="650" text-anchor="start" fill="#191919">0.0158</text>
+<path d="M210.0 204.0h527.9a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-527.9z" fill="#00b894"/>
+<text x="749.9" y="216.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">0.284</text>
+<text x="194.0" y="258.0" font-size="15" font-weight="600" text-anchor="end" fill="#191919">Swapped neighbours</text>
+<text x="194.0" y="277.0" font-size="12" font-weight="400" text-anchor="end" fill="#59636e">double</text>
+<path d="M210.0 244.0h42.1a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-42.1z" fill="#257de0"/>
+<text x="264.1" y="256.5" font-size="13" font-weight="650" text-anchor="start" fill="#191919">0.0246</text>
+<path d="M210.0 262.0h494.0a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-494.0z" fill="#00b894"/>
+<text x="716.0" y="274.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">0.266</text>
+<text x="194.0" y="316.0" font-size="15" font-weight="600" text-anchor="end" fill="#191919">Late values</text>
+<text x="194.0" y="335.0" font-size="12" font-weight="400" text-anchor="end" fill="#59636e">int</text>
+<path d="M210.0 302.0h36.1a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-36.1z" fill="#257de0"/>
+<text x="258.1" y="314.5" font-size="13" font-weight="650" text-anchor="start" fill="#191919">0.0214</text>
+<path d="M210.0 320.0h256.8a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-256.8z" fill="#00b894"/>
+<text x="478.8" y="332.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">0.139</text>
+<text x="194.0" y="374.0" font-size="15" font-weight="600" text-anchor="end" fill="#191919">Late values</text>
+<text x="194.0" y="393.0" font-size="12" font-weight="400" text-anchor="end" fill="#59636e">int64_t</text>
+<path d="M210.0 360.0h40.7a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-40.7z" fill="#257de0"/>
+<text x="262.7" y="372.5" font-size="13" font-weight="650" text-anchor="start" fill="#191919">0.0238</text>
+<path d="M210.0 378.0h526.4a4.0 4.0 0 0 1 4.0 4.0v8.0a4.0 4.0 0 0 1 -4.0 4.0h-526.4z" fill="#00b894"/>
+<text x="748.4" y="390.5" font-size="13" font-weight="400" text-anchor="start" fill="#59636e">0.283</text>
+</svg>
